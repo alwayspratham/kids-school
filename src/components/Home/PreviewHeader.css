@@ -1,0 +1,29 @@
+.preview-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #262626;
+  padding: 10px 20px;
+  color: white;
+}
+
+.preview-logo a {
+  color: #82b440;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.preview-actions a {
+  background: #82b440;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.preview-actions a:hover {
+  background: #6f9e34;
+}
